@@ -159,7 +159,7 @@ window.CHAPTERS = [
     ready: true,
     ext: "png",
     puzzles: {
-      24: {
+      25: {
         question: "Why is the hot spring so colorful?",
         options: ["A", "B", "C"],
         answer: "B",
